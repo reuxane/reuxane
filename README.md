@@ -1,30 +1,32 @@
-<h1 align="center"><img src="./assets/profile-banner.svg" width="760" alt="reuxane"></h1>
-<p align="center"><strong>Full-stack Developer · DevOps Engineer · AI Engineer</strong></p>
-<p align="center"><strong>English</strong> · <a href="./README.ru.md">Русский</a> · <a href="./README.uk.md">Українська</a></p>
+# reuxane
 
-## About
+**Python · JavaScript · C# · SQL**
 
-I take software from prototype through launch and ongoing support. I've worked on services that thousands of people use each month, with a focus on keeping them reliable as usage grows.
+I build Telegram bots and web applications, and automate data collection and processing. I take projects from prototype through deployment and ongoing support. Some of the services I've worked on serve thousands of users each month.
 
-## What I do
+**[Discuss your project on Telegram](https://t.me/reuxane)**
 
-- **Telegram bots** — conversation flows, databases, service integrations, and ongoing support.
-- **Web development** — responsive websites and web applications, from implementation to deployment.
-- **Data collection and processing** — parsing, cleaning, and structuring data for downstream use.
-- **Audience growth** — choosing acquisition channels, organizing ad integrations, and measuring results.
+**English** · [Русский](./README.ru.md) · [Українська](./README.uk.md)
 
-## Tech stack
+## What I can build for you
 
-- **Languages and web** · `Python` `JavaScript` `C#` `SQL` `HTML` `CSS`
-- **Databases** · `PostgreSQL` `SQLite`
-- **Infrastructure** · `Docker` `Git` `Linux`
+- **A new Telegram bot or an update to your existing one.** Conversation flows, databases, and integrations with the services you already use.
+- **A website or web application.** A responsive interface, a backend that fits the task, and deployment.
+- **A scraper or data automation.** Collect data from the sources you need, clean it, and send it to your system or prepare it for export.
+- **Traffic and ad integrations.** Choose acquisition channels, organize placements, and measure the results.
+
+## Tools I work with
+
+- **Web** · HTML, CSS
+- **Databases** · PostgreSQL, SQLite
+- **Deployment and development** · Docker, Linux, Git
+
+## How to get started
+
+For a new project, tell me what it needs to do and when you'd like to launch. If you already have a bot or website, send the link and a short note on what you'd like to change. We'll work out the scope and next steps on [Telegram](https://t.me/reuxane).
 
 ## GitHub activity
 
-<img src="./assets/github-stats.svg" width="760" alt="Public repositories, commits over the past 12 months, and most-used languages by code size">
+![Public repositories, commits over the past 12 months, and languages by code size](./assets/github-stats.svg)
 
-<sub>Own public repositories apart from this profile. Commits are counted on default branches. <a href="https://github.com/reuxane#contribution-graph">Contribution history</a></sub>
-
-## Contact
-
-For projects and collaboration, message me on [Telegram · @reuxane](https://t.me/reuxane).
+Data from my own [public repositories](https://github.com/reuxane?tab=repositories), excluding this profile. Commits are counted on default branches.
