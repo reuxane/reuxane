@@ -3,7 +3,7 @@
 <p align="center"><strong>Full-stack · DevOps · AI Engineering</strong><br>
 Telegram bots, web applications, and data automation</p>
 
-<p align="center"><img src="./assets/languages.svg" width="384" alt="Python, JavaScript, C#, SQL"></p>
+<p align="center"><img src="./assets/languages.svg" width="242" alt="Python, JavaScript, C#, SQL"></p>
 
 <p align="center"><a href="https://t.me/reuxane"><img src="./assets/telegram.svg" width="202" alt="Discuss your project with @reuxane on Telegram"></a></p>
 
@@ -11,22 +11,35 @@ Telegram bots, web applications, and data automation</p>
 
 ## What I can build for you
 
-I take projects from prototype through deployment and ongoing support. Some of the services I've worked on serve thousands of users each month.
+I help launch new products and improve existing ones. I handle development from prototype through deployment and ongoing support. Some of the services I've worked on serve thousands of users each month.
 
-- **A new Telegram bot or an update to your existing one.** Conversation flows, databases, and integrations with the services you already use.
-- **A website or web application.** A responsive interface, a backend that fits the task, and deployment.
-- **A scraper or data automation.** Collect data from the sources you need, clean it, and send it to your system or prepare it for export.
-- **Traffic and ad integrations.** Choose acquisition channels, organize placements, and measure the results.
+### Telegram bots
+
+I design conversation flows, set up data storage, and connect bots to the services you already use through APIs. If your bot is live, I can work with the existing code, update the conversation logic, or add integrations.
+
+### Websites and web applications
+
+I build responsive websites and web apps with a backend, database, and integrations. I can help scope the first release, build it, and deploy it. I also take on individual improvements to existing products.
+
+### Scraping and data automation
+
+I collect data from the sources you need, clean it, and put it into a consistent format. I can deliver it as an export, store it in a database, or send it to your system. For recurring collection, I build in scheduling and error handling.
+
+### Traffic and ad integrations
+
+I help choose channels for your audience, organize ad placements, and decide what to track. For example, comparing visits and inquiries by source can help you decide where to put the next round of ad spend.
 
 ## Tools I work with
 
-<p align="center"><img src="./assets/tools.svg" width="360" alt=""></p>
-
-<p align="center">HTML · CSS · PostgreSQL · SQLite · Docker · Linux · Git</p>
+<p align="center"><img src="./assets/tools.svg" width="326" alt="HTML, CSS, PostgreSQL, SQLite, Docker, Linux, Git"></p>
 
 ## How to get started
 
-For a new project, tell me what it needs to do and when you'd like to launch. If you already have a bot or website, send the link and a short note on what you'd like to change. We'll work out the scope and next steps on [Telegram](https://t.me/reuxane).
+1. **Tell me what you need.** For a new project, share the goal and a rough timeline. For an existing product, send a link and describe what you want to change.
+2. **Agree on the scope.** We'll decide what belongs in the first release, which services need to connect, and how we'll check that it works.
+3. **Review a working version.** I'll walk you through the main flows, agree on revisions with you, and discuss launch and ongoing support.
+
+[Discuss your project on Telegram](https://t.me/reuxane).
 
 ## GitHub activity
 
