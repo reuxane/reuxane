@@ -3,7 +3,7 @@
 <p align="center"><strong>Full-stack · DevOps · AI Engineering</strong><br>
 Telegram-боты, веб-сервисы и автоматизация данных</p>
 
-<p align="center"><img src="./assets/languages.svg" width="242" alt="Python, JavaScript, C#, SQL"></p>
+<p align="center"><img src="./assets/language-logos.svg" width="242" alt="Python, JavaScript, C#, SQL"></p>
 
 <p align="center"><a href="https://t.me/reuxane"><img src="./assets/telegram.svg" width="202" alt="Обсудить задачу с @reuxane в Telegram"></a></p>
 
@@ -31,7 +31,7 @@ Telegram-боты, веб-сервисы и автоматизация данн�
 
 ## С чем работаю
 
-<p align="center"><img src="./assets/tools.svg" width="326" alt="HTML, CSS, PostgreSQL, SQLite, Docker, Linux, Git"></p>
+<p align="center"><img src="./assets/tool-logos.svg" width="326" alt="HTML, CSS, PostgreSQL, SQLite, Docker, Linux, Git"></p>
 
 ## Как начать
 
