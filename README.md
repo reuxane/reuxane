@@ -1,14 +1,17 @@
-# reuxane
+<h1 align="center"><img src="./assets/wordmark.svg" width="760" alt="reuxane"></h1>
 
-**Python · JavaScript · C# · SQL**
+<p align="center"><strong>Full-stack · DevOps · AI Engineering</strong><br>
+Telegram bots, web applications, and data automation</p>
 
-I build Telegram bots and web applications, and automate data collection and processing. I take projects from prototype through deployment and ongoing support. Some of the services I've worked on serve thousands of users each month.
+<p align="center"><img src="./assets/languages.svg" width="384" alt="Python, JavaScript, C#, SQL"></p>
 
-**[Discuss your project on Telegram](https://t.me/reuxane)**
+<p align="center"><a href="https://t.me/reuxane"><img src="./assets/telegram.svg" width="202" alt="Discuss your project with @reuxane on Telegram"></a></p>
 
-**English** · [Русский](./README.ru.md) · [Українська](./README.uk.md)
+<p align="center"><sub><strong>English</strong> · <a href="./README.ru.md">Русский</a> · <a href="./README.uk.md">Українська</a></sub></p>
 
 ## What I can build for you
+
+I take projects from prototype through deployment and ongoing support. Some of the services I've worked on serve thousands of users each month.
 
 - **A new Telegram bot or an update to your existing one.** Conversation flows, databases, and integrations with the services you already use.
 - **A website or web application.** A responsive interface, a backend that fits the task, and deployment.
@@ -17,9 +20,9 @@ I build Telegram bots and web applications, and automate data collection and pro
 
 ## Tools I work with
 
-- **Web** · HTML, CSS
-- **Databases** · PostgreSQL, SQLite
-- **Deployment and development** · Docker, Linux, Git
+<p align="center"><img src="./assets/tools.svg" width="360" alt=""></p>
+
+<p align="center">HTML · CSS · PostgreSQL · SQLite · Docker · Linux · Git</p>
 
 ## How to get started
 
@@ -27,6 +30,6 @@ For a new project, tell me what it needs to do and when you'd like to launch. If
 
 ## GitHub activity
 
-![Public repositories, commits over the past 12 months, and languages by code size](./assets/github-stats.svg)
+<p align="center"><img src="./assets/github-stats.svg" width="760" alt="Public repositories, commits over the past 12 months, and languages by code size"></p>
 
 Data from my own [public repositories](https://github.com/reuxane?tab=repositories), excluding this profile. Commits are counted on default branches.

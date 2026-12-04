@@ -1,14 +1,17 @@
-# reuxane
+<h1 align="center"><img src="./assets/wordmark.svg" width="760" alt="reuxane"></h1>
 
-**Python · JavaScript · C# · SQL**
+<p align="center"><strong>Full-stack · DevOps · AI Engineering</strong><br>
+Telegram-боти, вебсервіси й автоматизація даних</p>
 
-Розробляю Telegram-ботів і вебсервіси, автоматизую збирання й обробку даних. Веду роботу від прототипу до запуску й супроводу. Серед моїх робіт є сервіси, якими користуються тисячі людей на місяць.
+<p align="center"><img src="./assets/languages.svg" width="384" alt="Python, JavaScript, C#, SQL"></p>
 
-**[Обговорити завдання в Telegram](https://t.me/reuxane)**
+<p align="center"><a href="https://t.me/reuxane"><img src="./assets/telegram.svg" width="202" alt="Обговорити завдання з @reuxane в Telegram"></a></p>
 
-[English](./README.md) · [Русский](./README.ru.md) · **Українська**
+<p align="center"><sub><a href="./README.md">English</a> · <a href="./README.ru.md">Русский</a> · <strong>Українська</strong></sub></p>
 
 ## Що в мене можна замовити
+
+Веду роботу від прототипу до запуску й супроводу. Серед моїх робіт є сервіси, якими користуються тисячі людей на місяць.
 
 - **Новий Telegram-бот або доопрацювання наявного.** Спроєктую сценарії, підключу базу даних та інтегрую бота з вашими сервісами.
 - **Сайт або вебзастосунок.** Створю адаптивний інтерфейс, розроблю серверну частину під завдання й розгорну застосунок.
@@ -17,9 +20,9 @@
 
 ## З чим працюю
 
-- **Веб** · HTML, CSS
-- **Бази даних** · PostgreSQL, SQLite
-- **Розгортання й розробка** · Docker, Linux, Git
+<p align="center"><img src="./assets/tools.svg" width="360" alt=""></p>
+
+<p align="center">HTML · CSS · PostgreSQL · SQLite · Docker · Linux · Git</p>
 
 ## Як почати
 
@@ -27,6 +30,6 @@
 
 ## Активність на GitHub
 
-![Публічні репозиторії, коміти за останні 12 місяців і мови за обсягом коду](./assets/github-stats.svg)
+<p align="center"><img src="./assets/github-stats.svg" width="760" alt="Публічні репозиторії, коміти за останні 12 місяців і мови за обсягом коду"></p>
 
 Дані з моїх [публічних репозиторіїв](https://github.com/reuxane?tab=repositories), за винятком репозиторію профілю. Коміти враховано в основних гілках.

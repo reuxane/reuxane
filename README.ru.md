@@ -1,14 +1,17 @@
-# reuxane
+<h1 align="center"><img src="./assets/wordmark.svg" width="760" alt="reuxane"></h1>
 
-**Python · JavaScript · C# · SQL**
+<p align="center"><strong>Full-stack · DevOps · AI Engineering</strong><br>
+Telegram-боты, веб-сервисы и автоматизация данных</p>
 
-Разрабатываю Telegram-ботов и веб-сервисы, автоматизирую сбор и обработку данных. Веду работу от прототипа до запуска и сопровождения. Среди моих работ есть сервисы, которыми пользуются тысячи людей в месяц.
+<p align="center"><img src="./assets/languages.svg" width="384" alt="Python, JavaScript, C#, SQL"></p>
 
-**[Обсудить задачу в Telegram](https://t.me/reuxane)**
+<p align="center"><a href="https://t.me/reuxane"><img src="./assets/telegram.svg" width="202" alt="Обсудить задачу с @reuxane в Telegram"></a></p>
 
-[English](./README.md) · **Русский** · [Українська](./README.uk.md)
+<p align="center"><sub><a href="./README.md">English</a> · <strong>Русский</strong> · <a href="./README.uk.md">Українська</a></sub></p>
 
 ## Что у меня можно заказать
+
+Веду работу от прототипа до запуска и сопровождения. Среди моих работ есть сервисы, которыми пользуются тысячи людей в месяц.
 
 - **Telegram-бот или доработка существующего.** Спроектирую сценарии, подключу базу данных и интегрирую бота с вашими сервисами.
 - **Сайт или веб-приложение.** Сделаю адаптивный интерфейс, разработаю серверную часть под задачу и разверну приложение.
@@ -17,9 +20,9 @@
 
 ## С чем работаю
 
-- **Веб** · HTML, CSS
-- **Базы данных** · PostgreSQL, SQLite
-- **Развёртывание и разработка** · Docker, Linux, Git
+<p align="center"><img src="./assets/tools.svg" width="360" alt=""></p>
+
+<p align="center">HTML · CSS · PostgreSQL · SQLite · Docker · Linux · Git</p>
 
 ## Как начать
 
@@ -27,6 +30,6 @@
 
 ## Активность на GitHub
 
-![Публичные репозитории, коммиты за последние 12 месяцев и языки по объёму кода](./assets/github-stats.svg)
+<p align="center"><img src="./assets/github-stats.svg" width="760" alt="Публичные репозитории, коммиты за последние 12 месяцев и языки по объёму кода"></p>
 
 Данные по моим [публичным репозиториям](https://github.com/reuxane?tab=repositories) без учёта репозитория профиля. Коммиты считаются в основных ветках.
