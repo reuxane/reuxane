@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="264" viewBox="0 0 760 264" role="img" aria-labelledby="title description">
+  <title id="title">GitHub statistics</title>
+  <desc id="description">6 public repositories, 27 commits in the past 12 months, and 4 languages by code size.</desc>
+  <defs>
+    <clipPath id="language-bar"><rect x="32" y="161" width="696" height="10" rx="5"/></clipPath>
+  </defs>
+  <rect x=".5" y=".5" width="759" height="263" rx="17.5" fill="#101D2D" stroke="#2C465F"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="32" y="59" fill="#F2F7FF" font-size="34" font-weight="700">6</text>
+    <text x="32" y="87" fill="#ADBDD0" font-size="19">Public repositories</text>
+    <text x="272" y="59" fill="#F2F7FF" font-size="34" font-weight="700">27</text>
+    <text x="272" y="87" fill="#ADBDD0" font-size="19">Commits in 12 months</text>
+    <text x="512" y="59" fill="#F2F7FF" font-size="34" font-weight="700">4</text>
+    <text x="512" y="87" fill="#ADBDD0" font-size="19">Languages</text>
+    <path d="M32 110h696" stroke="#2C465F"/>
+    <text x="32" y="142" fill="#E7F0FE" font-size="20" font-weight="700">Languages by code size</text>
+    <g clip-path="url(#language-bar)">
+    <rect x="32.000" y="161" width="216.361" height="10" fill="#79AAFF"/>
+    <rect x="248.361" y="161" width="205.074" height="10" fill="#68D9CC"/>
+    <rect x="453.436" y="161" width="141.507" height="10" fill="#B2A1F7"/>
+    <rect x="594.943" y="161" width="133.057" height="10" fill="#5B6A85"/>
+    </g>
+    <circle cx="37" cy="202" r="5" fill="#79AAFF"/>
+    <text x="52" y="207" fill="#DCE7F5" font-size="18">CSS <tspan fill="#ADBDD0">31.1%</tspan></text>
+    <circle cx="393" cy="202" r="5" fill="#68D9CC"/>
+    <text x="408" y="207" fill="#DCE7F5" font-size="18">Python <tspan fill="#ADBDD0">29.5%</tspan></text>
+    <circle cx="37" cy="233" r="5" fill="#B2A1F7"/>
+    <text x="52" y="238" fill="#DCE7F5" font-size="18">HTML <tspan fill="#ADBDD0">20.3%</tspan></text>
+    <circle cx="393" cy="233" r="5" fill="#5B6A85"/>
+    <text x="408" y="238" fill="#DCE7F5" font-size="18">JavaScript <tspan fill="#ADBDD0">19.1%</tspan></text>
+  </g>
+</svg>
